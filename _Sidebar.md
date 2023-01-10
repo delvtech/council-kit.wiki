@@ -17,4 +17,7 @@
 * [Optimistic Grants](https://github.com/element-fi/council-monorepo/wiki/Optimistic-Grants)
 * [Optimistic Rewards](https://github.com/element-fi/council-monorepo/wiki/Optimistic-Rewards)
 * [Simple Proxy](https://github.com/element-fi/council-monorepo/wiki/Simple-Proxy)
+
+**Audits**
+
 * [Audit Reports](https://github.com/element-fi/council/tree/main/audits)
