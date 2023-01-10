@@ -8,7 +8,7 @@
 * [Core Voting](https://github.com/element-fi/council-monorepo/wiki/Core-Voting-Contract)
 * [Voting Vaults Overview]()
 * [Timelock](https://github.com/element-fi/council-monorepo/wiki/Timelock)
-* [Treasury]()
+* [Treasury](https://github.com/element-fi/council-monorepo/wiki/Treasury)
 * [Spender]()
 * [Optimistic Grants]()
 * [Optimistic Rewards]()
