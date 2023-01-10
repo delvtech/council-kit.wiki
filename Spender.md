@@ -1,6 +1,6 @@
-Contract Name: Spender.sol
-Type/Category: Treasury/Governance
-Contract Source: ​https://github.com/element-fi/council/blob/main/contracts/features/Spender.sol
+* Contract Name: Spender.sol
+* Type/Category: Treasury/Governance
+* Contract Source: ​https://github.com/element-fi/council/blob/main/contracts/features/Spender.sol
 
 ## 1. Introduction (Summary)
 The spender contract is designed to leverage the variable quorum requirements of the core voting contract to enable a very small-scale grant program.
