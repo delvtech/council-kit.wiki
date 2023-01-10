@@ -1,6 +1,6 @@
 * Contract Name: Timelock.sol
 * Type/Category: Governance
-* Contract Source:​
+* Contract Source:​ https://github.com/element-fi/council/blob/main/contracts/features/Timelock.sol
 
 ## 1. Introduction (Summary)
 The timelock is a speed bump for calls. It requires calls to wait for a period before they can be executed. After a call is registered, the call can be removed during the waiting period, and an authorized address can extend the waiting period only once.
