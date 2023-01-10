@@ -9,7 +9,7 @@
 * [Voting Vaults Overview]()
 * [Timelock](https://github.com/element-fi/council-monorepo/wiki/Timelock)
 * [Treasury](https://github.com/element-fi/council-monorepo/wiki/Treasury)
-* [Spender]()
+* [Spender](https://github.com/element-fi/council-monorepo/wiki/Spender)
 * [Optimistic Grants]()
 * [Optimistic Rewards]()
 * [Simple Proxy]()
