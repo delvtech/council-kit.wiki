@@ -1,5 +1,6 @@
 **Council Protocol Wiki**
 
+* [Home](https://github.com/element-fi/council-monorepo/wiki)
 * [Council 101](https://github.com/element-fi/council-monorepo/wiki/Council-101)
 
 **Smart Contract Documentation**
