@@ -3,6 +3,9 @@
 * [Home](https://github.com/element-fi/council-monorepo/wiki)
 * [Council 101](https://github.com/element-fi/council-monorepo/wiki/Council-101)
 
+**Technical Guides**
+* [Getting Started](https://github.com/element-fi/council-kit/wiki/Getting-Started)
+
 **Smart Contract Documentation**
 
 * [Overview](https://github.com/element-fi/council-monorepo/wiki/Council-Protocol-Smart-Contracts)
