@@ -1,4 +1,4 @@
-# Protocol (Executable) Proposal Template
+# GP: [Title]
 
 ```markdown
 GP#: <# to be assigned>
