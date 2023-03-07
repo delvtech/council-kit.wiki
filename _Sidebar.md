@@ -1,10 +1,13 @@
-**Council Protocol Wiki**
+**Council Wiki**
 
 * [Home](https://github.com/element-fi/council-monorepo/wiki)
 * [Council 101](https://github.com/element-fi/council-monorepo/wiki/Council-101)
 
 **Technical Guides**
 * [Getting Started](https://github.com/element-fi/council-kit/wiki/Getting-Started)
+
+**Governance Proposal Framework**
+* [Example of a general governance framework and process](https://github.com/element-fi/council-kit/wiki/Example-of-a-general-governance-framework-and-process)
 
 **Smart Contract Documentation**
 
