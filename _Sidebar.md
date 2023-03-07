@@ -8,6 +8,8 @@
 
 **Governance Proposal Framework**
 * [Governance Proposal Framework Template](https://github.com/element-fi/council-kit/wiki/Example-of-a-general-governance-framework-and-process)
+* [DAO (Social) Proposal Template](https://github.com/element-fi/council-kit/wiki/DAO-(Social)-Proposal-Template)
+* [Protocol (Executable) Proposal Template](https://github.com/element-fi/council-kit/wiki/Protocol-(Executable)-Proposal-Template)
 
 **Smart Contract Documentation**
 
