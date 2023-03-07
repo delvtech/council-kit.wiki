@@ -42,7 +42,8 @@ Executable Proposals will pass by a simple majority if the quorum has been met. 
 **2) DAO (Social) Proposals** 
 
 This category of proposals should be used when a community member makes a request of the DAO that cannot be executed or enforced on-chain.
-    1. **Examples:** Adding, improving, or removing governance processes, such as updating the Governance process itself or migrating forums or communication channels to other venues.
+
+Examples: Adding, improving, or removing governance processes, such as updating the Governance process itself or migrating forums or communication channels to other venues.
 
 
 ### An Example of the **Proposal Process:**
