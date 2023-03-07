@@ -34,9 +34,10 @@ Some examples of common practices for governance venues:
 **1) Protocol (Executable) Proposals**
 
 This category of proposals should be used when implementation involves the execution of one or more smart contract operations by accounts controlled by the DAO.
-    1. Examples: Technical upgrades to the governed Protocol, additional features, incentive programs, and more. 
-    
-    **Details:** Executable Proposals will pass by a simple majority if the quorum has been met. Note that quorum isn’t a percentage but rather an absolute amount. There are specific types of votes that can have lower or higher quorums. For example, grants spending may entail various amounts of disbursements and having distinct quorums for each level of spending. Or, for governance actions such as freezing the protocol, one might choose a high quorum for further security.  
+
+Examples: Technical upgrades to the governed Protocol, additional features, incentive programs, and more. 
+
+Executable Proposals will pass by a simple majority if the quorum has been met. Note that quorum isn’t a percentage but rather an absolute amount. There are specific types of votes that can have lower or higher quorums. For example, grants spending may entail various amounts of disbursements and having distinct quorums for each level of spending. Or, for governance actions such as freezing the protocol, one might choose a high quorum for further security.  
     
 **2) DAO (Social) Proposals** 
 
