@@ -68,7 +68,8 @@ Some examples of common practices for governance venues:
 
 ### An Example of a **DAO (Social) Proposal Lifecycle Breakdown & Criteria**
 
-![SecondCycle.png](Proposal%20Framework%20Template%20(Council)%20e6f23f940e0d464ea02c68506282fd17/SecondCycle.png)
+![SecondCycle](https://user-images.githubusercontent.com/32653033/223541477-d5b45a2f-0256-4e0c-8ca2-5acc7cd8a0b8.png)
+
 
 **Official Status Lifecycle for a DAO (Social) Proposal** 
 
@@ -105,7 +106,7 @@ Some examples of common practices for governance venues:
 
 - The **Accepted/Rejected** status is the final state of a proposal after being voted on. If it passes, it is officially accepted by the community (with actions of the proposal being implemented) and is given the Accepted status. If not, the proposal is rejected and labeled as such.
 
-### An Example of a **Protocol (Executable) Proposal Lifecycle Breakdown & Criteria**
+### An Example of a Protocol (Executable) Proposal Lifecycle Breakdown & Criteria**
 
 **Official Status Lifecycle for a Protocol (Executable) Proposal**
 
@@ -115,7 +116,7 @@ Some examples of common practices for governance venues:
 
 [Idea] ➡️ [Draft] ➡️ [Proposed] ➡️ [Review] ➡️ [Off-chain Poll] ➡️ [Review] ➡️ [On-chain Vote] ➡️ [Accepted/Rejected] ➡️  [Execution] 
 
-![FirstCycle.png](Proposal%20Framework%20Template%20(Council)%20e6f23f940e0d464ea02c68506282fd17/FirstCycle.png)
+![FirstCycle](https://user-images.githubusercontent.com/32653033/223541608-b519b334-acb2-48a9-84aa-2f373d7857ec.png)
 
 **Idea** 
 
