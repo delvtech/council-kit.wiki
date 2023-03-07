@@ -5,6 +5,7 @@
 
 **Technical Guides**
 * [Getting Started](https://github.com/element-fi/council-kit/wiki/Getting-Started)
+* [How to Create Your Own Voting Vault with Council](https://github.com/element-fi/council-kit/wiki/How-to-Create-Your-Own-Voting-Vault-with-Council)
 
 **Governance Proposal Framework**
 * [Governance Proposal Framework Template](https://github.com/element-fi/council-kit/wiki/Example-of-a-general-governance-framework-and-process)
