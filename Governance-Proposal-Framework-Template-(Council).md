@@ -15,13 +15,13 @@ Some examples of common practices for governance venues:
 - [Commonwealth](https://commonwealth.im/)
 - [Discourse](https://www.discourse.org/)
 
-**Snapshot (Off-Chain Polling)**: Snapshot is an off-chain polling system that provides a simple voting interface that allows users to signal sentiment on proposals (directly). This is typically used as a way to gauge if a proposal should move onto to on-chain vote. 
+**Snapshot (Off-Chain Polling)**: Snapshot is an off-chain polling system that provides a simple voting interface that allows users to signal sentiment on proposals (directly). This is typically used as a way to gauge if a proposal should move onto an on-chain vote. 
 
 - [Snapshot.org](https://snapshot.org/#/)
 
-**Governance Dashboard (Council Reference UI):** This is a part of the Council Kit tooling framework, and allows your governance system to have a dedicated UI for on-chain voting. Amongst other things, this UI allows users to review information on proposals, delegate voting power, view other voters and voting activity, and participate in on-chain voting. 
+**Governance Dashboard (Council Reference UI):** This is a part of the Council Kit tooling framework, and allows your governance system to have a dedicated UI for on-chain voting. This UI allows users to review information on proposals, delegate voting power, view other voter profiles and their voting activity, and participate in on-chain voting. 
 
-**Discord #Governance Channel:** If your project already uses Discord as a community management system, think about creating a dedicated governance channel in your server to discuss proposal ideas, provide feedback on current proposals, share opinions on current polls and votes, and more. 
+**Discord #Governance Channel:** If your project already uses Discord as a community management system, think about creating a dedicated governance channel in your server to allow governance participants to discuss proposal ideas, provide feedback on current proposals, share opinions on current polls and votes, and more. 
 
 - [Discord](https://discord.com/)
 
@@ -38,7 +38,7 @@ Some examples of common practices for governance venues:
 1. **Protocol (Executable):** This category of proposals should be used when implementation involves the execution of one or more smart contract operations by accounts controlled by the DAO.
     1. **Examples:** Technical upgrades to the governed Protocol, additional features, incentive programs, and more. 
     
-    **Details:** Executable Proposals will pass by a simple majority if the quorum has been met. Note that quorum isn’t a percentage but rather a flat amount. There are specific types of votes that can have lower or higher quorums. For example, when spending for grants, spending may involve having various amounts and having different quorums for each level of spending. Or, for governance actions such as freezing the protocol, one might choose a high quorum for further security.  
+    **Details:** Executable Proposals will pass by a simple majority if the quorum has been met. Note that quorum isn’t a percentage but rather an absolute amount. There are specific types of votes that can have lower or higher quorums. For example, grants spending may entail various amounts of disbursements and having distinct quorums for each level of spending. Or, for governance actions such as freezing the protocol, one might choose a high quorum for further security.  
     
 2. **DAO (Social):** This category of proposals should be used when a community member makes a request of the DAO that cannot be executed or enforced on-chain.
     1. **Examples:** Adding, improving, or removing governance processes, such as updating the Governance process itself or migrating forums or communication channels to other venues.
@@ -58,9 +58,9 @@ Some examples of common practices for governance venues:
 7. After the Snapshot poll has finished (the voting period is 5 days): 
     1. For DAO Proposals, this is the final decision of the proposal being officially accepted or rejected by the community. 
     2. For Protocol Proposals, the sentiment of the community will be officially captured. If the poll passes, it will advance to the next stage of the lifecycle. If the poll is rejected, the author may go back and update it to better position it for future consideration. 
-8. After the successful passing of the off-chain poll, the Protocol Proposal must go through a long enough review period to have gone through an official code audit/review and be deemed safe to advance to an on-chain poll and possible execution.
-9. Once the review period is complete (along with the audit/review), the proposal will move to an on-chain vote (the voting period is 8 days max). The outcome of the on-chain vote will dictate whether or not it is executable. If it passes, it is officially accepted and can move to execution into the governed Protocol. If it is rejected, no execution will occur. 
-10. After a Protocol proposal has been executed, the changes are updated onchain to the protocol, and the lifecycle of the proposal concludes. 
+8. After the successful passing of the off-chain poll, the Protocol Proposal must go through a long enough review period that allows sufficient time for an official code audit/review and be deemed safe to advance to an on-chain poll and possible execution.
+9. Once the review period is complete (along with the audit/review), the proposal will move to an on-chain vote (the voting period is 8 days max). The outcome of the on-chain vote will dictate whether or not it is executable. If it passes, it is officially accepted and can move to execution into the governed protocol. If it is rejected, no execution will occur. 
+10. After a Protocol proposal has been executed, the changes are updated on-chain to the protocol, and the lifecycle of the proposal concludes. 
 
 ## Proposal Lifecycles
 
@@ -79,12 +79,12 @@ Some examples of common practices for governance venues:
 
 **Idea** 
 
-- The **Idea** status is an informal stage of the lifecycle of a DAO governance proposal. This is when an idea is seeded for a proposal and has been posted on Discord, the forum, or even Twitter.
+- The **Idea** status is an informal stage of the lifecycle of a DAO governance proposal. This stage involves an idea being seeded for a proposal and made available for discussion in Discord, the forum, or Twitter (whatever is the preferred venue).
 
 **Draft**
 
-- The **Draft** status is a formal status on the governance forum, where a proposal has been created using the provided template in hopes of getting support and feedback from the community. Based on community feedback, the author of the proposal should make updates and edits to the proposal. The goal of the `Draft` proposal status is to get enough feedback and support to achieve soft consensus in order to confidently proceed with a formal proceed without it getting immediately shot down. The draft proposal status also helps avoid having “garbage proposals” make it through to Off-chain polls and helps eliminate voting fatigue that the community would face without this stage.
-- Once posted on the governance forum as a **Draft**, all questions and comments should be addressed and taken into consideration, to further improve the proposal before moving to the next stage. If they are ignored, it is less likely for the proposal to pass the Off-chain Poll.
+- The **Draft** status is a formal status on the governance forum, where a proposal has been created using the provided template in hopes of obtaining feedback and ultimately garnering the community's support. Based on community feedback, the author of the proposal should make updates and edits to the proposal. The goal of the `Draft` proposal status is to obtain sufficient feedback and support to achieve soft consensus in order to confidently proceed with the formal process without it being immediately shot down. The draft proposal status also helps avoid having “garbage proposals” make it through to Off-chain polls and helps eliminate voting fatigue that the community would face without this stage.
+- Once posted on the governance forum as a **Draft**, all questions and comments should be addressed and taken into consideration, to further improve the proposal before moving to the next stage. If they are ignored, it is less likely that the proposal will pass the Off-chain Poll.
 
 **Proposed**
 
