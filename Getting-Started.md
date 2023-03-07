@@ -5,7 +5,7 @@
 
 ## Setting up UI config object
 
-- [This section can be skipped] to deploy a UI for Element's smart contracts.
+- [This section can be skipped] to deploy a UI for Council's smart contracts.
 - [Council Config section of the README](https://github.com/element-fi/council-kit/tree/main/apps/council-ui#council-config) - helpful reference.
 - If a Goerli deployment has been made, start by editing the [Goerli config](https://github.com/element-fi/council-kit/blob/main/apps/council-ui/src/config/goerli.ts). If you used [@council/deploy](https://github.com/element-fi/council-kit/tree/main/packages/council-deploy), you can make use of the existing helper code to grab addresses from the latest deploy.
 - For mainnet, simply edit the [Mainnet config](https://github.com/element-fi/council-kit/blob/main/apps/council-ui/src/config/mainnet.ts).
