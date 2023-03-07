@@ -1,5 +1,3 @@
-# Proposal Framework Template (Council)
-
 ## **Guidelines to keep in mind when creating a Governance Proposal Framework**
 
 1. **Explicitness:** A proposal should clearly define and address a specific behavior or single responsibility. If it proposes multiple actions, it should be split into multiple explicit proposals. 
