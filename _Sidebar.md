@@ -8,7 +8,7 @@
 * [How to Create Your Own Voting Vault with Council](https://github.com/element-fi/council-kit/wiki/How-to-Create-Your-Own-Voting-Vault-with-Council)
 
 **Governance Proposal Framework**
-* [Governance Proposal Framework Template](https://github.com/element-fi/council-kit/wiki/Example-of-a-general-governance-framework-and-process)
+* [Governance Proposal Framework Template](https://github.com/element-fi/council-kit/wiki/Governance-Proposal-Framework-Template-(Council))
 * [DAO (Social) Proposal Template](https://github.com/element-fi/council-kit/wiki/DAO-(Social)-Proposal-Template)
 * [Protocol (Executable) Proposal Template](https://github.com/element-fi/council-kit/wiki/Protocol-(Executable)-Proposal-Template)
 
