@@ -1,11 +1,13 @@
+## Introduction 
+
 This tutorial is at an intermediate level and is aimed at developers who have some experience with writing smart contracts in Solidity. In this tutorial, we explore the requirements of writing a voting vault and give an example of how to create an NFT voting vault.
 
 The boundaries on what is allowed as a voting vault are endless and are only limited by the interface that the Core Voting contract must be able to use to load data from the Vault. The Core Voting contract does not make any assumptions on the allocation of votes between voting vaults, the source of the votes, or the length of time the user has had them. 
 
 WARNING: if the total number of votes in the system exceeds size u128, overflows are possible. The interface that the vault must match looks like:
 
-‘‘‘
 
+```
 interface IVotingVault {
 	/// @notice Attempts to load the voting power of a user
 	/// @param user The address we want to load the voting power of
@@ -18,8 +20,7 @@ interface IVotingVault {
     	bytes calldata extraData
 	) external returns (uint256);
 }
-
-‘‘‘
+```
 
 The voting vault must be able to retrieve the voting power for a user at the timestamp that the vote was created. Not following this temporal ordering can result in attacks on the governance system such as flashloans, or in the worst cases votes being falsely created. The vault then returns this power to the core voting contract when asked to do so. The voting vault can use the extra data provided to load or manipulate votes, or it can be used for custom instructions. 
 
@@ -28,7 +29,7 @@ Example: https://github.com/element-fi/council/blob/main/contracts/vaults/Optimi
 For our first example of a voting vault, consider a vault that allows anyone who calls it to have any number of votes per request.
 
 
-‘‘‘
+```
 
 contract FriendlyVault is IVotingVault {
 
@@ -43,7 +44,7 @@ contract FriendlyVault is IVotingVault {
 	}
 }
 
-‘‘‘
+```
 
 The voting vault contracts that have been deployed for the Element DAO all use upgradable proxies to ensure that when users deposit governance tokens (or other voting power systems such as NFTs, other types of tokens, reputation or identity, etc) and a change is made to the voting algorithms, they do not need to move the governance tokens to retain their votes/voting power. This upgradability design is not mandatory. However, the tooling for historical lookups developed for the Council Protocol uses hash based data locations for storage, and as a result, may have incompatibilities with other systems.
 
@@ -56,7 +57,7 @@ The [History.sol](https://github.com/element-fi/council/blob/main/contracts/libr
 In this tutorial, we will use it to build an implementation of an NFT vesting vault without any delegation. First, we will create a deposit function which transfers a user’s NFT into the contract. Note: users can maintain control of the NFT if the NFT contract contains a historical ownership lookup system such as the Compound (COMP) token. 
 
 
-‘‘‘
+```
 
 // SPDX-License-Identifier: Apache-2.0
 pragma solidity ^0.8.3;
@@ -123,7 +124,7 @@ contract NFTVault {
 }
 
 
-‘‘‘
+```
 
 
 This NFT voting vault contact is defined with an immutable NFT token and then for each token added the user who transferred it gets one vote. When the user adds a new token, their sum is incremented in the history mapping, and when the vault is queried the sum of the most recent timestamp before the query is returned. It does not support withdrawals or delegation but these actions flow from this same pattern. 
