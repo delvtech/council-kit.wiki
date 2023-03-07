@@ -1,10 +1,10 @@
 # Introduction to Council
 
-The Council Protocol was created because there are no governance frameworks that exist today that meet the realistic needs of day-to-day and long-term governance.
+Council represents the next evolution of on-chain governance, allowing anyone to build adaptable governance systems that meet both the practical needs of day-to-day activities and the required flexibility of long-term governance. 
+
+The Council Protocol and Council Kit enable builders to use the security of on-chain governance while allowing for unprecedented modularity and flexibility.
 
 Council is here to reinvigorate the standard model for DAO governance - keeping decentralization at the forefront and allowing DAOs to scale their decision-making. 
-
-Council is a governance system designed to be modular and adaptable, helping suit the needs of your DAO.
 
 ## Key Features of the Protocol
 
@@ -19,9 +19,9 @@ The Council Protocol's key value proposition is the introduction of new governan
   - A new structure that assumes the best out of grantees & offers tools to empower the delivery of grant outlines
   - A way to move rewards calculation off-chain and alleviate the limitations of traditional rewards programs.
 
-## Build with Council
+## Build with Council Kit
 
-Get up and running with Council with our quick start guides, smart contract documentation, a fully customizable reference UI, a Javascript SDK, and, of course, fully open-source code.
+Get up and running with Council Kit and check out our quick start guides, smart contract documentation, a fully customizable reference UI, a Javascript SDK, and, of course, fully open-source code. 
 
 
 ## Support & Contribute
