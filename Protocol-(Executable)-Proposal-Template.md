@@ -1,4 +1,4 @@
-# GP: [Title]
+# GP-X: [Title]
 
 ```markdown
 GP#: <# to be assigned>
