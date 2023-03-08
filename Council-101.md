@@ -10,7 +10,7 @@ The Council Protocol introduces a new governance system that allows for improvem
 - Capital-efficient voting via a novel governance primitive called Voting Vaults
 - A community entrusted Governance Steering Council (GSC)
 
-Delegation, Voting Vaults and the GSC will be explained in more detail later in this guide.
+Core voting and delegation of voting power provide basic functionality for the governance system while voting vaults allow the governance ecosystem to be more inclusive and give governance participants a capital efficient way to be active in protocol governance without sacrificing yield opportunities across DeFi. Delegation, Voting Vaults and the GSC will be explained in more detail later in this guide.
 
 ## Core Voting
 
