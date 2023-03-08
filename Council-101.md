@@ -12,6 +12,8 @@ The Council Protocol introduces a new governance system that allows for improvem
 
 Delegation, Voting Vaults and the GSC will be explained in more detail later in this guide.
 
+## Core Voting
+
 Central to the Council Protocol is the [Core Voting Contract](https://github.com/element-fi/council/blob/main/contracts/CoreVoting.sol). The Core Voting Contract defines voting power, tracks proposals, and measures voting power before the execution of any proposal. However, the Core Voting Contract expands on those principles by allowing the much desired configurability of contract parameters:
 
 - **Customizable Voting Strategies**: When a user votes, the Core Voting Contract will reference a pre-approved list of voting strategies. These strategies define the calculation of voting power and validate a user's voting power for that particular strategy, enabling multiple methods to exist simultaneously.
