@@ -76,7 +76,7 @@ Anyone with Voting Power can assign all of their Voting Power in the protocol to
 This alleviates the issues of having to keep up with the multitude of discussions that happen surrounding the protocol, and having to interact with on-chain contracts for each decision that needs to be made. Reducing the governance load on each participant ultimately helps to reduce some of the friction and encourage higher levels of voter participation in governance decisions.
 
 
-## What Parameters Governance Operates
+## Parameters that Governance Operates
 
 ### General Governance
 - **Quorum**: The required minimum number of voting power in support of a proposal for it to succeed (this value is fixed and not a percentage of total voting power).
