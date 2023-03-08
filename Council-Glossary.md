@@ -1,4 +1,4 @@
-## Voting Information
+## Voting
 
 **Voting Power**: The basic unit of governance power used for voting on proposals, which determines whether proposals pass or fail. Governance participants hold Voting Power, which they can then delegate for it to be usable in governance.
 
@@ -19,8 +19,6 @@
 **Timelock**: The timelock is a speed bump for calls [needs to be defined, possibly in the glossary]. It requires calls to wait for a period before they can be executed. After a call is registered, the call can be removed during the waiting period, and an authorized address can extend the waiting period only once.
 
 ## Voting Vaults
-
-**Vault**: A generic term for a yield-bearing asset.
 
 **Voting Vaults**: Set of smart contracts that determine how voting power is counted in the system. Each voting vault can be programmed to measure any metric to distribute voting power. For example: one voting vault could assign 1 vote per token deposited, another one could assign 0.05 votes per token vested, while another could assign 1000 votes per successful governance proposal submitted by a user. This gives the system enough flexibility to evolve alongside the needs of the DAO.
 
