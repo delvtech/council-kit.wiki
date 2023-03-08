@@ -16,7 +16,7 @@
 
 **Voting Period (On-chain)**: The total voting period in which votes can be cast. [Minimum voting period][extra voting period] is the layout of the total time for voting. On-chain proposals have a voting period that is to be defined by the DAO.
 
-**Timelock**: The timelock is a speed bump for calls [needs to be defined, possibly in the glossary]. It requires calls to wait for a period before they can be executed. After a call is registered, the call can be removed during the waiting period, and an authorized address can extend the waiting period only once.
+**Timelock**: The timelock is a speed bump for calls. It requires calls to wait for a period before they can be executed. After a call is registered, the call can be removed during the waiting period, and an authorized address can extend the waiting period only once.
 
 ## Voting Vaults
 
