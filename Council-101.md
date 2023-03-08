@@ -75,8 +75,6 @@ Anyone with Voting Power can assign all of their Voting Power in the protocol to
 
 This alleviates the issues of having to keep up with the multitude of discussions that happen surrounding the protocol, and having to interact with on-chain contracts for each decision that needs to be made. Reducing the governance load on each participant ultimately helps to reduce some of the friction and encourage higher levels of voter participation in governance decisions.
 
-### How is the Governance Steering Council (GSC) formed?
-
 
 ## What Parameters Governance Operates
 
