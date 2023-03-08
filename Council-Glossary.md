@@ -20,7 +20,7 @@
 
 ## Voting Vaults
 
-**Voting Vaults**: Set of smart contracts that determine how voting power is counted in the system. Each voting vault can be programmed to measure any metric to distribute voting power. For example: one voting vault could assign 1 vote per token deposited, another one could assign 0.05 votes per token vested, while another could assign 1000 votes per successful governance proposal submitted by a user. This gives the system enough flexibility to evolve alongside the needs of the DAO.
+**Voting Vaults**: Set of smart contracts that determine how voting power is counted in the system. Each voting vault can be programmed to measure any metric to distribute voting power. For example, one voting vault could assign 1 vote per token deposited, another one could assign 0.05 votes per token vested, while another could assign 1000 votes per successful governance proposal submitted by a user. This gives the system enough flexibility to evolve alongside the needs of the DAO.
 
 Voting Vaults provide the ability to assign voting power to specific types of tokens/positions. The result is beautiful — governance users can maximize capital efficiency while maintaining the ability to delegate or vote when the time comes. Voting vaults are designed to be upgraded, allowing for voting vault logic to be updated by governance and to avoid the pains that come with governance upgrade migrations.
 
