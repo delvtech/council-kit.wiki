@@ -14,7 +14,7 @@ Core voting and delegation of voting power provide basic functionality for the g
 
 ## Core Voting
 
-Central to the Council Protocol is the [Core Voting Contract](https://github.com/element-fi/council/blob/main/contracts/CoreVoting.sol). The Core Voting Contract defines voting power, tracks proposals, and measures voting power prior to the execution of any proposal. Importantly, the Core Voting Contract allows configurability of various contract parameters:
+Central to the Council Protocol is the [Core Voting Contract](https://github.com/element-fi/council/blob/main/contracts/CoreVoting.sol). The Core Voting Contract defines voting power, tracks proposals, and measures voting power prior to the execution of any proposal. It also allows various contract parameters to be configured:
 
 - **Customizable Voting Strategies**: When a user votes, the Core Voting Contract will reference a pre-approved list of voting strategies. These strategies define the calculation of voting power and validate a user's voting power for that particular strategy, enabling multiple methods to exist simultaneously.
 
