@@ -67,7 +67,7 @@ Examples of commonly used Voting Vaults include:
 
 - **GSC Vault** – enables a mode of governance that is distinct from other voting vaults; it provides one vote to each member of the GSC. Members can create, vote, and execute proposals if the GSC quorum is met, with quorum set by the DAO.
 
-To learn about possible voting vaults that can be created, check out this [blog post](https://medium.com/element-finance/an-introduction-to-elements-governance-model-efea13d1c7ee).
+Learn about some of the possible voting vaults that can be created in this [blog post](https://medium.com/element-finance/an-introduction-to-elements-governance-model-efea13d1c7ee).
 
 ### How does delegated voting work?
 
