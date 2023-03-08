@@ -1,4 +1,4 @@
-The current state of on-chain governance is often a monolithic contract with little room for adaptability, customization, or scalability.
+The current state of most on-chain governance is often a monolithic contract with little room for adaptability, customization, or scalability.
 
 Most on-chain contracts require large transaction and audit costs. Monolithic on-chain contracts also create significant friction in conducting routine operations. Each transaction, update, or change to the core protocols requires the consensus of the entire DAO, leading to governance fatigue, slow-moving operations, and overall inefficiencies.
 
