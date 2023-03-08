@@ -22,6 +22,7 @@ Central to the Council Protocol is the [Core Voting Contract](https://github.com
 
 - **Optional Timelock**: A timelock is typically only used for security-critical votes. This means increased efficiency for more minor proposals and measured protections for highly sensitive proposals.
 
+
 An overview of governance roles, voting vaults, and delegation will provide the reader with the requisite knowledge to understand how the baseline framework works and what properties can be configured to suit the particular needs of a DAO.
 
 ## Governance Roles
