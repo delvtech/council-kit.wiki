@@ -14,11 +14,11 @@ Delegation, Voting Vaults and the GSC will be explained in more detail later in 
 
 Central to the Council Protocol is the [Core Voting Contract](https://github.com/element-fi/council/blob/main/contracts/CoreVoting.sol). The Core Voting Contract defines voting power, tracks proposals, and measures voting power before the execution of any proposal. However, the Core Voting Contract expands on those principles by allowing the much desired configurability of contract parameters:
 
-**Customizable Voting Strategies**: When a user votes, the Core Voting Contract will reference a pre-approved list of voting strategies. These strategies define the calculation of voting power and validate a user's voting power for that particular strategy, enabling multiple methods to exist simultaneously.
+- **Customizable Voting Strategies**: When a user votes, the Core Voting Contract will reference a pre-approved list of voting strategies. These strategies define the calculation of voting power and validate a user's voting power for that particular strategy, enabling multiple methods to exist simultaneously.
 
-**Customizable Quorum**: A customizable quorum threshold can be set which checks that the minimum amount of votes required for a proposal's voting results to be considered valid before a contract call to be executed. The quorum value may change as governance begins to understand participation rates but all changes to quorum requirements must be ratified by the governance community. Ultimately, this means that governance can vary the security threshold on any on-chain action with very high granularity.
+- **Customizable Quorum**: A customizable quorum threshold can be set which checks that the minimum amount of votes required for a proposal's voting results to be considered valid before a contract call to be executed. The quorum value may change as governance begins to understand participation rates but all changes to quorum requirements must be ratified by the governance community. Ultimately, this means that governance can vary the security threshold on any on-chain action with very high granularity.
 
-**Optional Timelock**: A timelock is typically only used for security-critical votes. This means increased efficiency for more minor proposals and measured protections for highly sensitive proposals.
+- **Optional Timelock**: A timelock is typically only used for security-critical votes. This means increased efficiency for more minor proposals and measured protections for highly sensitive proposals.
 
 An overview of governance roles, voting vaults, and delegation will provide the reader with the requisite knowledge to understand how the baseline framework works and what properties can be configured to suit the particular needs of a DAO.
 
