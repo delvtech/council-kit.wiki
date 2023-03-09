@@ -53,7 +53,7 @@ Finally, don't forget to create a `packages/council-deploy/.env` file and add yo
 
 ## Customizing Council
 
-If you've followed the guide up to this point, you can already deploy a default version of Council by using the `packages/council-deploy/src/deployCouncil.ts` script (just jump to the [Deploying Council Contracts](#Deploying-the-Contracts) section)
+If you've followed the guide up to this point, you can already deploy a default version of Council by using the `packages/council-deploy/src/deployCouncil.ts` script (just jump to the [Deploying Council Contracts](#user-content-deploying-the-council-contracts) section)
 
 However, chances are that you'll need to make some configuration adjustments to the script for this Council deployment to fit your DAO's structure and needs, such as:
 
