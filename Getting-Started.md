@@ -16,7 +16,7 @@
 - The Reference UI uses [Alchemy](https://www.alchemy.com/) to fetch data, so you'll need to acquire Alchemy API keys for each configured chain.
 - If you added new chains, you'll have to add them to the node provider object in the `apps/council-ui/src/provider.ts` file.
 - There are two deployment options outlined in this section of the guide: GitHub Pages and Vercel.
-- To use GitHub Pages, fork the repo and configure the Pages settings to use "GitHub Actions" as the build and deployment source. You'll also need to add some repository secrets to enable the deployment workflow. You can follow this [UI deployment guide](https://hackmd.io/mexenTaKTfKwnjjbKzftdg) for more details on this process.
+- To use GitHub Pages, fork the repo and configure the Pages settings to use "GitHub Actions" as the build and deployment source. You'll also need to add some repository secrets to enable the deployment workflow. You can follow this [UI deployment guide](https://github.com/element-fi/council-kit/wiki/Reference-UI-Deployment-Guide-(GitHub-Pages)) for more details on this process.
 - To use Vercel, follow their documentation on deploying with Git.
 
 ## Updating a new proposal when it gets created
