@@ -58,7 +58,7 @@ If you've followed the guide up to this point, you can already deploy a default 
 However, chances are that you'll need to make some configuration adjustments to the script for this Council deployment to fit your DAO's structure and needs, such as:
 
 * Will the DAO use a Governance Token? If so, does it already have one on the blockchain?
-* Will the DAO use a [Governance Steering Council]()?
+* Will the DAO use a [Governance Steering Council](https://medium.com/element-finance/the-governance-steering-council-63aea7732262)?
 * Does the DAO have an existing Treasury contract?
 * Which Voting Vaults will the DAO use?
 
