@@ -12,7 +12,7 @@
 
 **Quorum**: Minimum amount of votes required for a proposal's voting results to be considered valid. The purpose of this quorum is to ensure that the only measures that pass have adequate voter participation. More specifically, for a proposal to succeed, a minimum amount of voting power (defined by the DAO) must participate in the vote. The quorum value may change as governance begins to understand participation rates but all changes to quorum requirements must be ratified by the governance community.
 
-**Voting Period (Snapshot)**: The total voting period in which votes can be cast. Proposals on Snapshot have a voting period that is to be defined by the DAO.
+**Voting Period (Off-chain polling)**: The total voting period in which votes can be cast on an off-chain polling platform (e.g. Snapshot), if the DAO has chosen to include an off-chain polling step in their governance framework before moving proposals to an on-chain vote.
 
 **Voting Period (On-chain)**: The total voting period in which votes can be cast. [Minimum voting period][extra voting period] is the layout of the total time for voting. On-chain proposals have a voting period that is to be defined by the DAO.
 
