@@ -38,4 +38,4 @@ Council Kit goes beyond the smart contracts and positions Council as an all-in-o
 
 
 ## Support & Contribute
-Building Council has been an absolute pleasure and we couldn't have done it without the feedback and support from you all. We're always looking to make Council better, so please let us know how we can continue to improve by filing Issues or ask how you can start making PRs and contribute! Check out the contributor guide [here](https://github.com/element-fi/council-kit/blob/main/CONTRIBUTORS.md). 
+Building Council has been an absolute pleasure and we couldn't have done it without the feedback and support from you all. We're always looking to make Council better, so please let us know how we can continue to improve by filing Issues or ask how you can start making PRs and contribute! Check out the [contributor guide](https://github.com/element-fi/council-kit/blob/main/CONTRIBUTORS.md). 
