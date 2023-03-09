@@ -1,8 +1,10 @@
-## Deploying the Council smart your contracts (CLI)
-- [@council/deploy](https://github.com/element-fi/council-kit/tree/main/packages/council-deploy): This is a command-line tool that simplifies the process of deploying smart contracts to the blockchain. It also serves as a helpful reference for developers who want to understand how the deployment process works in more detail. You can follow this [Contracts deployment guide](https://hackmd.io/YWIbQBoCT4ufexk95tnF1Q?both) for more details on how to use it.
+## Deploying your Council Smart Contracts (CLI)
+- The process for properly deploying the smart contracts is detailed in the [Contracts deployment guide](https://hackmd.io/YWIbQBoCT4ufexk95tnF1Q?both).
+- [@council/deploy](https://github.com/element-fi/council-kit/tree/main/packages/council-deploy): This is a command-line tool that simplifies the process of deploying smart contracts to the blockchain. It also serves as a helpful reference for developers who want to understand how the deployment process works in more detail.
 - Council Smart Contracts repo [mock deploy script](https://github.com/element-fi/council/blob/main/test/integration/helpers/deploy.ts): This is another deployment script that can be used as a reference to understand how to deploy contracts manually, without using the CLI tool.
 
 ## Setting up the UI config object
+- The process for setting up and deploying the Reference UI to GitHub Pages is detailed in the [UI deployment guide](https://hackmd.io/mexenTaKTfKwnjjbKzftdg).
 - Before deploying the reference UI, you'll need to adjust the UI config object to point to the correct addresses for your deployed smart contracts.
 - If you've deployed your contracts to the Goerli test network, start by editing the Goerli config in the `apps/council-ui/src/config/goerli.ts` file. If you used @council/deploy, you can use the helper code to grab addresses from the latest deploy. They should all be gathered in 
 `packages/council-deploy/src/deployments/goerli.deployments.json`
@@ -10,7 +12,7 @@
 - If you've deployed to a network other than Goerli or the mainnet, you'll need to create a new config in the `apps/council-ui/src/config/` directory based on one of the existing configs. Then, add the new config to the `council.config.ts` file.
 
 ## Deploying the static UI
-- Now that the UI config is done, you can deploy the Council Kit Reference UI. 
+- Now that the UI config is done, you can deploy the Council Kit Reference UI. This is also covered in the [UI deployment guide](https://hackmd.io/mexenTaKTfKwnjjbKzftdg).
 - The Reference UI uses [Alchemy](https://www.alchemy.com/) to fetch data, so you'll need to acquire Alchemy API keys for each configured chain.
 - If you added new chains, you'll have to add them to the node provider object in the `apps/council-ui/src/provider.ts` file.
 - There are two deployment options outlined in this section of the guide: GitHub Pages and Vercel.
