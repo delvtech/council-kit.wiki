@@ -1,5 +1,5 @@
 ## Deploying your Council Smart Contracts (CLI)
-- The process for properly deploying the smart contracts is detailed in the [Contracts deployment guide](https://hackmd.io/YWIbQBoCT4ufexk95tnF1Q?both).
+- The process for properly deploying the smart contracts is detailed in the [Contracts deployment guide](https://github.com/element-fi/council-kit/wiki/Council-Deployment-Guide).
 - [@council/deploy](https://github.com/element-fi/council-kit/tree/main/packages/council-deploy): This is a command-line tool that simplifies the process of deploying smart contracts to the blockchain. It also serves as a helpful reference for developers who want to understand how the deployment process works in more detail.
 - Council Smart Contracts repo [mock deploy script](https://github.com/element-fi/council/blob/main/test/integration/helpers/deploy.ts): This is another deployment script that can be used as a reference to understand how to deploy contracts manually, without using the CLI tool.
 
