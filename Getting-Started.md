@@ -12,7 +12,7 @@
 - If you've deployed to a network other than Goerli or the mainnet, you'll need to create a new config in the `apps/council-ui/src/config/` directory based on one of the existing configs. Then, add the new config to the `council.config.ts` file.
 
 ## Deploying the static UI
-- Now that the UI config is done, you can deploy the Council Kit Reference UI. This is also covered in the [UI deployment guide](https://hackmd.io/mexenTaKTfKwnjjbKzftdg).
+- Now that the UI config is done, you can deploy the Council Kit Reference UI. This is also covered in the [UI deployment guide](https://github.com/element-fi/council-kit/wiki/Reference-UI-Deployment-Guide-(GitHub-Pages)).
 - The Reference UI uses [Alchemy](https://www.alchemy.com/) to fetch data, so you'll need to acquire Alchemy API keys for each configured chain.
 - If you added new chains, you'll have to add them to the node provider object in the `apps/council-ui/src/provider.ts` file.
 - There are two deployment options outlined in this section of the guide: GitHub Pages and Vercel.
