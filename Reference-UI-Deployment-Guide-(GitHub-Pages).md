@@ -1,4 +1,4 @@
-If you've deployed the Council contracts on the blockchain, and are looking for a UI to interact with them, the [Council Kit](https://github.com/element-fi/council-kit) provides a Reference UI that you can deploy and plug into your contracts.
+If you've deployed the Council contracts on the blockchain, and are looking for a UI to interact with them, the [Council Kit](https://github.com/element-fi/council-kit) provides a Reference UI that you can deploy and plug into your contracts. You can also follow the [video tutorial](https://www.youtube.com/watch?v=BrW5SBz2PLw).
 
 This guide will show you how to deploy the Reference UI on GitHub Pages, but you can use a similar process to deploy it onto your preferred platform instead
 
