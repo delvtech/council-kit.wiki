@@ -8,6 +8,7 @@
 * [Council Deployment Guide](https://github.com/element-fi/council-kit/wiki/Council-Deployment-Guide)
 * [Reference UI Deployment Guide (GitHub Pages)](https://github.com/element-fi/council-kit/wiki/Reference-UI-Deployment-Guide-(GitHub-Pages))
 * [How to Create Your Own Voting Vault with Council](https://github.com/element-fi/council-kit/wiki/How-to-Create-Your-Own-Voting-Vault-with-Council)
+* [Contributors Guide](https://github.com/element-fi/council-kit/blob/main/CONTRIBUTORS.md)
 
 **Governance Proposal Framework**
 * [Governance Proposal Framework Template](https://github.com/element-fi/council-kit/wiki/Governance-Proposal-Framework-Template-(Council))
