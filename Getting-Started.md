@@ -4,7 +4,7 @@
 - Council Smart Contracts repo [mock deploy script](https://github.com/element-fi/council/blob/main/test/integration/helpers/deploy.ts): This is another deployment script that can be used as a reference to understand how to deploy contracts manually, without using the CLI tool.
 
 ## Setting up the UI config object
-- The process for setting up and deploying the Reference UI to GitHub Pages is detailed in the [UI deployment guide](https://hackmd.io/mexenTaKTfKwnjjbKzftdg).
+- The process for setting up and deploying the Reference UI to GitHub Pages is detailed in the [UI deployment guide](https://github.com/element-fi/council-kit/wiki/Reference-UI-Deployment-Guide-(GitHub-Pages)).
 - Before deploying the reference UI, you'll need to adjust the UI config object to point to the correct addresses for your deployed smart contracts.
 - If you've deployed your contracts to the Goerli test network, start by editing the Goerli config in the `apps/council-ui/src/config/goerli.ts` file. If you used @council/deploy, you can use the helper code to grab addresses from the latest deploy. They should all be gathered in 
 `packages/council-deploy/src/deployments/goerli.deployments.json`
