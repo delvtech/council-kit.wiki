@@ -3,7 +3,7 @@ If you've deployed the Council contracts on the blockchain, and are looking for 
 This guide will show you how to deploy the Reference UI on GitHub Pages, but you can use a similar process to deploy it onto your preferred platform instead
 
 ## Requirements
-* A previous deployment of the Council Contracts on the blockchain (follow the [deployment guide](https://hackmd.io/YWIbQBoCT4ufexk95tnF1Q?both) if you need help)
+* A previous deployment of the Council Contracts on the blockchain (follow the [deployment guide](https://github.com/element-fi/council-kit/wiki/Council-Deployment-Guide) if you need help)
 * GitHub account
 * Node provider (e.g. Alchemy)
 * More?
