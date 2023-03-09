@@ -16,8 +16,6 @@ The Council Kit includes apps and packages that will help you with various tasks
 * Node provider URI and API Key (e.g. Alchemy)
 * Private Key for an Ethereum address to deploy the contracts
 
-If you would like further guidance on how to set up any of these requirements, check out our [Environment Setup](#) section
-
 ## Clone the council-kit repository
 
 The first step is just getting [the code](https://github.com/element-fi/council-kit). We'll do that by using `git` to clone the repository from GitHub, so open up your preferred command line terminal and run the following command:
