@@ -10,6 +10,10 @@
 * [How to Create Your Own Voting Vault with Council](https://github.com/element-fi/council-kit/wiki/How-to-Create-Your-Own-Voting-Vault-with-Council)
 * [Contributors Guide](https://github.com/element-fi/council-kit/blob/main/CONTRIBUTORS.md)
 
+**Video Tutorials**
+* [Get Started with the Council SDK](https://www.youtube.com/watch?v=-M5MfgO5tkA&t=2s)
+* [Deploying the Council UI to Github Pages](https://www.youtube.com/watch?v=BrW5SBz2PLw&t=345s)
+
 **Governance Proposal Framework**
 * [Governance Proposal Framework Template](https://github.com/element-fi/council-kit/wiki/Governance-Proposal-Framework-Template-(Council))
 * [DAO (Social) Proposal Template](https://github.com/element-fi/council-kit/wiki/DAO-(Social)-Proposal-Template)
