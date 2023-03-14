@@ -212,4 +212,4 @@ yarn workspace council-sdk-starter getVoterActivity
 
 ![](https://i.imgur.com/bfl2nGO.png)
 
-With this, you've successfully instantiated a Council VotingContract and queried the votes that a specific voter has made on it, and interacted with a few parts of the SDK along the way. We're excited to see what you'll build from here on out, and don't hesitate to contact us through our [Discord](https://discord.gg/jdBrgDZk)!
+With this, you've successfully instantiated a Council VotingContract and queried the votes that a specific voter has made on it, and interacted with a few parts of the SDK along the way. We're excited to see what you'll build from here on out! Don't hesitate to contact us through our [Discord](https://discord.gg/jdBrgDZk)!
