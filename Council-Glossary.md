@@ -29,14 +29,18 @@ The timelock is a speed bump for calls (i.e., the smart contract code to be exec
 
 # Voting Vaults
 
-**Voting Vaults**: Set of smart contracts that determine how voting power is counted in the system. Each voting vault can be programmed to measure any metric to distribute voting power. For example, one voting vault could assign 1 vote per token deposited, another one could assign 0.05 votes per token vested, while another could assign 1000 votes per successful governance proposal submitted by a user. This gives the system enough flexibility to evolve alongside the needs of the DAO.
+### **Voting Vaults:** 
+Set of smart contracts that determine how voting power is counted in the system. Each voting vault can be programmed to measure any metric to distribute voting power. For example, one voting vault could assign 1 vote per token deposited, another one could assign 0.05 votes per token vested, while another could assign 1000 votes per successful governance proposal submitted by a user. This gives the system enough flexibility to evolve alongside the needs of the DAO.
 
 Voting Vaults provide the ability to assign voting power to specific types of tokens/positions. The result is beautiful — governance users can maximize capital efficiency while maintaining the ability to delegate or vote when the time comes. Voting vaults are designed to be upgraded, allowing for voting vault logic to be updated by governance and to avoid the pains that come with governance upgrade migrations.
 
 The creation of a voting vault begins with defining a strategy for counting votes / providing voting power. Once the logic has been established, governance will vote to approve the method, and if successful, the integration can be completed, following which users can start voting.
 
-**Locking Vault**: The locking vault allows users to deposit their tokens into a contract in exchange for voting power, which can also be delegated to a different user. The vault tracks the historical voting power of each address and, when asked for voting power, searches the historical record of that address’ voting power at the time when the vote was proposed.
+### **Locking Vault:** 
+The locking vault allows users to deposit their tokens into a contract in exchange for voting power, which can also be delegated to a different user. The vault tracks the historical voting power of each address and, when asked for voting power, searches the historical record of that address’ voting power at the time when the vote was proposed.
 
-**Vesting Vault**: The vesting vault has the same functionality that the locking vault has, but for vesting. This vault allows locked / vesting positions to still have voting power in the governance system and does so by using a defined multiplier for the vested tokens over unvested. For example, vested tokens could count for 0.05 votes each while unvested tokens count for 1 vote each.
+### **Vesting Vault:** 
+The vesting vault has the same functionality that the locking vault has, but for vesting. This vault allows locked / vesting positions to still have voting power in the governance system and does so by using a defined multiplier for the vested tokens over unvested. For example, vested tokens could count for 0.05 votes each while unvested tokens count for 1 vote each.
 
-**Governance Steering Council (GSC) Vault**: The GSC vault enables a mode of governance that is distinct from other voting vaults. It gives one vote to each member of the Council. When attached to a core voting contract, it enables the council members to vote on proposals and execute them only with agreement from the Council. The Council is selected by a continuous election of governance power in another core voting system.
+### **Governance Steering Council (GSC) Vault:** 
+The GSC vault enables a mode of governance that is distinct from other voting vaults. It gives one vote to each member of the Council. When attached to a core voting contract, it enables the council members to vote on proposals and execute them only with agreement from the Council. The Council is selected by a continuous election of governance power in another core voting system.
