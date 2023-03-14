@@ -8,12 +8,12 @@
 * [Council Deployment Guide](https://github.com/element-fi/council-kit/wiki/Council-Deployment-Guide)
 * [Reference UI Deployment Guide (GitHub Pages)](https://github.com/element-fi/council-kit/wiki/Reference-UI-Deployment-Guide-(GitHub-Pages))
 * [How to Create Your Own Voting Vault with Council](https://github.com/element-fi/council-kit/wiki/How-to-Create-Your-Own-Voting-Vault-with-Council)
-* [SDK Guide: Using Typescript to interact with Council Contracts](https://github.com/element-fi/council-kit/wiki/SDK-Guide:-Using-Typescript-to-interact-with-Council-Contracts)
 * [Contributors Guide](https://github.com/element-fi/council-kit/blob/main/CONTRIBUTORS.md)
 
 **Video Tutorials**
 * [Get Started with the Council SDK](https://www.youtube.com/watch?v=-M5MfgO5tkA&t=2s)
 * [Deploying the Council UI to Github Pages](https://www.youtube.com/watch?v=BrW5SBz2PLw&t=345s)
+* [Council UI Overview](https://www.youtube.com/watch?v=LFg5NUdDtQs&list=PLUz3k1KZhOta3D_1_G2OMTNxczvfXk5jn&index=3)
 
 **Governance Proposal Framework**
 * [Governance Proposal Framework Template](https://github.com/element-fi/council-kit/wiki/Governance-Proposal-Framework-Template-(Council))
