@@ -1,27 +1,33 @@
 # Voting
 
-### **Voting Power**
+### **Voting Power:**
 The basic unit of governance power used for voting on proposals, which determines whether proposals pass or fail. Governance participants hold Voting Power, which they can then delegate for it to be usable in governance.
 
 ### **Delegation:**
 Governance participants can delegate their voting power/voting rights to an address. Delegation can be given to one address at a time, including the holder’s own address. Note that delegation does not lock tokens; it simply adds votes to the chosen delegate address. This allows token holders' votes to be used in governance through their delegates, which reduces both the financial and mental cost of participating in governance for individual holders.
 
-**Proposal:** 
+### **Proposal:** 
 Formal request to make a change on how any part of the protocol works. This can include, but is not limited to: adding, deleting or updating smart contract code, changing the protocol's stated mission or vision, defining how to spend treasury assets, executing any kind of on-chain transaction, changing governance processes and parameters, among others. Users will decide on whether a proposal passes or fails by using their Voting Power. Proposal types may include Protocol (Executable) Proposals and DAO (Social) Proposals, but the specific proposal types depend on the governance framework defined by the DAO.
 
-**Voting on Protocol Proposals**: Users can vote for or against single proposals once they have voting rights delegated to their wallet address. Votes can be cast while a proposal is in the “Active” state; the proposal may be queued in the Timelock.
+### **Voting on Protocol Proposals:** 
+Users can vote for or against single proposals once they have voting rights delegated to their wallet address. Votes can be cast while a proposal is in the “Active” state; the proposal may be queued in the Timelock.
 
-**Governance Steering Council (GSC)**: Group of delegates who have surpassed a pre-established threshold of delegated Voting Power (by the DAO) and have claimed this governance role. The GSC holds additional governance powers, as well as the additional responsibilities that come with them. The extent of the GSC's functions and permissions is to be decided by the DAO through a governance proposal. If a GSC member’s delegated voting power falls below the DAO-defined member threshold, any delegate can “kick” them from the GSC at which point they will lose their additional powers.
+### **Governance Steering Council (GSC):** 
+Group of delegates who have surpassed a pre-established threshold of delegated Voting Power (by the DAO) and have claimed this governance role. The GSC holds additional governance powers, as well as the additional responsibilities that come with them. The extent of the GSC's functions and permissions is to be decided by the DAO through a governance proposal. If a GSC member’s delegated voting power falls below the DAO-defined member threshold, any delegate can “kick” them from the GSC at which point they will lose their additional powers.
 
-**Quorum**: Minimum amount of votes required for a proposal's voting results to be considered valid. The purpose of this quorum is to ensure that the only measures that pass have adequate voter participation. More specifically, for a proposal to succeed, a minimum amount of voting power (defined by the DAO) must participate in the vote. The quorum value may change as governance begins to understand participation rates but all changes to quorum requirements must be ratified by the governance community.
+### **Quorum:** 
+Minimum amount of votes required for a proposal's voting results to be considered valid. The purpose of this quorum is to ensure that the only measures that pass have adequate voter participation. More specifically, for a proposal to succeed, a minimum amount of voting power (defined by the DAO) must participate in the vote. The quorum value may change as governance begins to understand participation rates but all changes to quorum requirements must be ratified by the governance community.
 
-**Voting Period (Off-chain polling)**: The total voting period in which votes can be cast on an off-chain polling platform (e.g. Snapshot), if the DAO has chosen to include an off-chain polling step in their governance framework before moving proposals to an on-chain vote.
+### **Voting Period (Off-chain polling):** 
+The total voting period in which votes can be cast on an off-chain polling platform (e.g. Snapshot), if the DAO has chosen to include an off-chain polling step in their governance framework before moving proposals to an on-chain vote.
 
-**Voting Period (On-chain)**: The total voting period in which votes can be cast. [Minimum voting period][extra voting period] is the layout of the total time for voting. On-chain proposals have a voting period that is to be defined by the DAO.
+### **Voting Period (On-chain):** 
+The total voting period in which votes can be cast. [Minimum voting period][extra voting period] is the layout of the total time for voting. On-chain proposals have a voting period that is to be defined by the DAO.
 
-**Timelock**: The timelock is a speed bump for calls (i.e., the smart contract code to be executed if the proposal passes). It requires calls to wait for a period before they can be executed. After a call is registered, the call can be removed during the waiting period, and an authorized address can extend the waiting period only once.
+### **Timelock:** 
+The timelock is a speed bump for calls (i.e., the smart contract code to be executed if the proposal passes). It requires calls to wait for a period before they can be executed. After a call is registered, the call can be removed during the waiting period, and an authorized address can extend the waiting period only once.
 
-## Voting Vaults
+# Voting Vaults
 
 **Voting Vaults**: Set of smart contracts that determine how voting power is counted in the system. Each voting vault can be programmed to measure any metric to distribute voting power. For example, one voting vault could assign 1 vote per token deposited, another one could assign 0.05 votes per token vested, while another could assign 1000 votes per successful governance proposal submitted by a user. This gives the system enough flexibility to evolve alongside the needs of the DAO.
 
