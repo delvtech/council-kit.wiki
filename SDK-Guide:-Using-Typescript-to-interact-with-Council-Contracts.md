@@ -64,7 +64,7 @@ If your scripts need to make on-chain transactions, you'll have to add a wallet 
 
 ## Write an example script: Get Voter Activity
 
-Let's create an example script in Typescript to get the voting activity of one voter in the DAO, using the SDK. here's the full code that we'll get through, for reference:
+Let's create an example script in Typescript to get the voting activity of one voter in the DAO, using the SDK. Here's the full code that we'll go through, for reference:
 
 ```
 import { CouncilContext, VoteResults, VotingContract, Ballot } from "@council/sdk";
