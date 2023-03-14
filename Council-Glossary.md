@@ -1,6 +1,7 @@
 ## Voting
 
-**Voting Power**: The basic unit of governance power used for voting on proposals, which determines whether proposals pass or fail. Governance participants hold Voting Power, which they can then delegate for it to be usable in governance.
+### **Voting Power**: 
+The basic unit of governance power used for voting on proposals, which determines whether proposals pass or fail. Governance participants hold Voting Power, which they can then delegate for it to be usable in governance.
 
 **Delegation**: Governance participants can delegate their voting power/voting rights to an address. Delegation can be given to one address at a time, including the holder’s own address. Note that delegation does not lock tokens; it simply adds votes to the chosen delegate address. This allows token holders' votes to be used in governance through their delegates, which reduces both the financial and mental cost of participating in governance for individual holders.
 
