@@ -1,11 +1,13 @@
-## Voting
+# Voting
 
-### **Voting Power**: 
+### **Voting Power**
 The basic unit of governance power used for voting on proposals, which determines whether proposals pass or fail. Governance participants hold Voting Power, which they can then delegate for it to be usable in governance.
 
-**Delegation**: Governance participants can delegate their voting power/voting rights to an address. Delegation can be given to one address at a time, including the holder’s own address. Note that delegation does not lock tokens; it simply adds votes to the chosen delegate address. This allows token holders' votes to be used in governance through their delegates, which reduces both the financial and mental cost of participating in governance for individual holders.
+### **Delegation:**
+Governance participants can delegate their voting power/voting rights to an address. Delegation can be given to one address at a time, including the holder’s own address. Note that delegation does not lock tokens; it simply adds votes to the chosen delegate address. This allows token holders' votes to be used in governance through their delegates, which reduces both the financial and mental cost of participating in governance for individual holders.
 
-**Proposal**: Formal request to make a change on how any part of the protocol works. This can include, but is not limited to: adding, deleting or updating smart contract code, changing the protocol's stated mission or vision, defining how to spend treasury assets, executing any kind of on-chain transaction, changing governance processes and parameters, among others. Users will decide on whether a proposal passes or fails by using their Voting Power. Proposal types may include Protocol (Executable) Proposals and DAO (Social) Proposals, but the specific proposal types depend on the governance framework defined by the DAO.
+**Proposal:** 
+Formal request to make a change on how any part of the protocol works. This can include, but is not limited to: adding, deleting or updating smart contract code, changing the protocol's stated mission or vision, defining how to spend treasury assets, executing any kind of on-chain transaction, changing governance processes and parameters, among others. Users will decide on whether a proposal passes or fails by using their Voting Power. Proposal types may include Protocol (Executable) Proposals and DAO (Social) Proposals, but the specific proposal types depend on the governance framework defined by the DAO.
 
 **Voting on Protocol Proposals**: Users can vote for or against single proposals once they have voting rights delegated to their wallet address. Votes can be cast while a proposal is in the “Active” state; the proposal may be queued in the Timelock.
 
