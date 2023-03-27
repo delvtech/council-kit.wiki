@@ -195,7 +195,7 @@ At the same time, the Timelock contract owns the CoreVoting contract. As such, t
 
 If the DAO does not have a treasury contract they want to use with Council, the script will deploy a treasury contract.
 
-However, if the DAO does have its own treasury contract, it don't need to deploy a new one, so you can just remove the following code:
+However, if the DAO does have its own treasury contract, it doesn't need to deploy a new one, so you can just remove the following code:
 
 ```
 const treasury = await deployTreasury({
