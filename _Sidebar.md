@@ -13,8 +13,8 @@
 
 **Video Tutorials**
 * [Council UI Overview](https://www.youtube.com/watch?v=LFg5NUdDtQs&list=PLUz3k1KZhOta3D_1_G2OMTNxczvfXk5jn&index=3)
-* [Get Started with the Council SDK](https://www.youtube.com/watch?v=-M5MfgO5tkA&t=2s)
 * [Deploying the Council UI to Github Pages](https://www.youtube.com/watch?v=BrW5SBz2PLw&t=345s)
+* [Get Started with the Council SDK](https://www.youtube.com/watch?v=-M5MfgO5tkA&t=2s)
 * [Extending the SDK](https://youtu.be/ldfFzUpLlGk)
 
 **Governance Proposal Framework**
