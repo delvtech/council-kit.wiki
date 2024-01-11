@@ -41,6 +41,7 @@
 **Glossaries** 
 * [Council Glossary](https://github.com/element-fi/council-kit/wiki/Council-Glossary)
 
-**Audits**
+**Security and Audits**
 
 * [Audit Reports](https://github.com/element-fi/council/tree/main/audits)
+* [Council Protocol Security Management](https://github.com/delvtech/council-kit/wiki/Council-Protocol-Security-Management)
