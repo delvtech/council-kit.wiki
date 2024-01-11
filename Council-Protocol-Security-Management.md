@@ -33,7 +33,7 @@ The framework below may help to categorize the vulnerability and evaluate the ri
 
 <br/>
 
-| <div style="width:150px">Severity Level</div> | Impact |
+| <div style="width:250px">Severity Level</div> | Impact |
 | ------------ | -------------------- |
 | High | The flaw could result in governance voting result manipulation, temporary freezing of user funds, or direct theft of user funds.|
 | Medium | The flaw could result in a smart contract unable to operate due to lack of token funds, unbounded gas consumption, theft of gas, or griefing (e.g., no profit motive for an attacker, but damage to the users or the protocol) |
