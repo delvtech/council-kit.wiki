@@ -33,7 +33,7 @@ The framework below may help to categorize the vulnerability and evaluate the ri
 
 <br/>
 
-| <div style="width:130px">Severity Level</div> | Impact |
+| <div style="width:150px">Severity Level</div> | Impact |
 | ------------ | -------------------- |
 | High | The flaw could result in governance voting result manipulation, temporary freezing of user funds, or direct theft of user funds.|
 | Medium | The flaw could result in a smart contract unable to operate due to lack of token funds, unbounded gas consumption, theft of gas, or griefing (e.g., no profit motive for an attacker, but damage to the users or the protocol) |
@@ -42,7 +42,7 @@ The framework below may help to categorize the vulnerability and evaluate the ri
 
 <br/> 
 
-| <div style="width:130px">Difficulty Level</div> | Description |
+| <div style="width:150px">Difficulty Level</div> | Description |
 | ----------- | -------------------- |
 | High | An attacker must have privileged access to the system, may need to know complex technical details, or must discover other weaknesses to exploit this issue.|
 | Medium | An attacker must write an exploit or will need in-depth knowledge of the system.|
@@ -51,7 +51,7 @@ The framework below may help to categorize the vulnerability and evaluate the ri
 
 <br/>
 
-| <div style="width:130px">Likelihood</div> | Description |
+| <div style="width:150px">Likelihood</div> | Description |
 | ----------- | -------------------- |
 | High | High Probability of an incident occuring.|
 | Medium | Potential of a security incident in the long term.|
