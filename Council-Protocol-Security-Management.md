@@ -1,5 +1,3 @@
-# Council Protocol Security Management
-
 Security has always been a top priority at DELV. We work diligently to earn and maintain the trust people have in our products including Council which enables decentralized governance as a foundational system for DAOs.
 
 The purpose of this section is to lay out a high-level process outlining how any potential security vulnerabilities discovered in the Council Protocol will be handled. It will cover where critical updates will be communicated with the intent to drive a timely and coordinated resolution among DAOs using Council. Timely communication can ensure that DAOs will be able to take swift action to minimize the impact of any threats while DELV and security collaborators work to patch the vulnerability and push an upgrade to the Protocol. 
