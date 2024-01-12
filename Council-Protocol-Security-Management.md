@@ -33,29 +33,86 @@ The framework below may help to categorize the vulnerability and evaluate the ri
 
 <br/>
 
-| <div style="width:250px">Severity Level</div> | Impact |
-| ------------ | -------------------- |
-| High | The flaw could result in governance voting result manipulation, temporary freezing of user funds, or direct theft of user funds.|
-| Medium | The flaw could result in a smart contract unable to operate due to lack of token funds, unbounded gas consumption, theft of gas, or griefing (e.g., no profit motive for an attacker, but damage to the users or the protocol) |
-| Low | Contract fails to deliver promised returns, but doesn't lose value. | 
-| Undetermined | The extent of the risk is not immediately determinable. |
+<table>
+  <thead>
+    <tr>
+        <th width=150px>Severity Level</th>
+        <th>Impact</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>High</td>
+        <td>The flaw could result in governance voting result manipulation, temporary freezing of user funds, or direct theft of user funds.</td>
+    </tr>
+    <tr>
+        <td>Medium</td>
+        <td>The flaw could result in a smart contract unable to operate due to lack of token funds, unbounded gas consumption, theft of gas, or griefing (e.g., no profit motive for an attacker, but damage to the users or the protocol).</td>
+    </tr>
+    <tr>
+        <td>Low</td>
+        <td>Contract fails to deliver promised returns, but doesn't lose value.</td>
+    </tr>
+    <tr>
+        <td>Undetermined</td>
+        <td>The extent of the risk is not immediately determinable.</td>
+    </tr>
+  </tbody>
+</table>
 
 <br/> 
 
-| <div style="width:150px">Difficulty Level</div> | Description |
-| ----------- | -------------------- |
-| High | An attacker must have privileged access to the system, may need to know complex technical details, or must discover other weaknesses to exploit this issue.|
-| Medium | An attacker must write an exploit or will need in-depth knowledge of the system.|
-| Low | The flaw is well known; public tools for its exploitation exist or can be scripted.|
-| Undetermined | The difficulty of exploitation is not immediately determinable.|
+<table>
+  <thead>
+    <tr>
+        <th width=150px>Difficulty Level</th>
+        <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>High</td>
+        <td>An attacker must have privileged access to the system, may need to know complex technical details, or must discover other weaknesses to exploit this issue.</td>
+    </tr>
+    <tr>
+        <td>Medium</td>
+        <td>An attacker must write an exploit or will need in-depth knowledge of the system.</td>
+    </tr>
+    <tr>
+        <td>Low</td>
+        <td>The flaw is well known; public tools for its exploitation exist or can be scripted.</td>
+    </tr>
+    <tr>
+        <td>Undetermined</td>
+        <td>The difficulty of exploitation is not immediately determinable.</td>
+    </tr>
+  </tbody>
+</table>
 
 <br/>
 
-| <div style="width:150px">Likelihood</div> | Description |
-| ----------- | -------------------- |
-| High | High Probability of an incident occuring.|
-| Medium | Potential of a security incident in the long term.|
-| Low | Low probability of an incident ocurring.|
+<table>
+  <thead>
+    <tr>
+        <th width=150px>Likelihood</th>
+        <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>High</td>
+        <td>High Probability of an incident occuring.</td>
+    </tr>
+    <tr>
+        <td>Medium</td>
+        <td>Potential of a security incident in the long term.</td>
+    </tr>
+    <tr>
+        <td>Low</td>
+        <td>Low probability of an incident ocurring.</td>
+    </tr>
+  </tbody>
+</table>
 
 <br/>
 
